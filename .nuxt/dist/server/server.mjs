@@ -1,0 +1,1 @@
+export { default } from "file:///Users/pierre/Music/macWin/HomeAppSrc/npcif/v8/v3/src/node_modules/.pnpm/@nuxt+vite-builder@4.2.1_magicast@0.5.1_nuxt@4.2.1_@parcel+watcher@2.5.1_@vue+compiler-_d9b4eddc4957b3c816e519053b4a9343/node_modules/@nuxt/vite-builder/dist/runtime/vite-node.mjs"
